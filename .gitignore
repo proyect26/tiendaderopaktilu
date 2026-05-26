@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+node_modules/
+vendor/
+.env
+.env.*
+storage/*.key
+*.sqlite
+*.sqlite3-journal
+*.db-journal
+/.idea
+/.vscode
