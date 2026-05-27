@@ -28,3 +28,4 @@ En este entorno no están instalados `php` ni `composer`, así que no pude gener
 - `style.css`
 - `database.sql`
 - `katylu_shop.sqlite3`
+# tiendaderopaktilu
